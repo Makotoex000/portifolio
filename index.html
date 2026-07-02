@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luan Makoto // Software Engineer</title>
+<meta name="description" content="Portfolio de Luan Makoto, Desenvolvedor de Software Full-Stack.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOADING -->
+<div id="boot-screen">
+  <div class="boot-inner">
+    <div class="boot-logo">LM<span class="boot-cursor">_</span></div>
+    <div class="boot-bar-track">
+      <div class="boot-bar-fill" id="boot-bar-fill"></div>
+    </div>
+    <p class="boot-text" id="boot-text" data-i18n="boot.loading">LOADING PORTFOLIO...</p>
+    <p class="boot-press" id="boot-press" data-i18n="boot.press">PRESS START</p>
+  </div>
+  <div class="scanlines"></div>
+</div>
+
+<!-- BACKGROUND-->
+<canvas id="starfield"></canvas>
+
+<!-- NAVBAR -->
+<header id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Topo">
+      <span class="pixel-heart" aria-hidden="true"></span>
+      <span>LUAN.EXE</span>
+    </a>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="#hero" data-i18n="nav.home">HOME</a>
+      <a href="#about" data-i18n="nav.about">SOBRE</a>
+      <a href="#skills" data-i18n="nav.skills">SKILLS</a>
+      <a href="#projects" data-i18n="nav.projects">PROJETOS</a>
+      <a href="#experience" data-i18n="nav.experience">XP</a>
+      <a href="#education" data-i18n="nav.education">EDUCAÇÃO</a>
+      <a href="#contact" data-i18n="nav.contact">CONTATO</a>
+    </nav>
+
+    <div class="nav-controls">
+      <button id="sound-toggle" class="pixel-btn small" aria-label="Mute/unmute sound" title="Som">🔊</button>
+      <button id="lang-toggle" class="pixel-btn small" aria-label="Trocar idioma" title="Language">PT | EN</button>
+      <button id="nav-burger" class="pixel-btn small burger" aria-label="Abrir menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- INICIO -->
+  <section id="hero">
+    <div class="crt-frame reveal">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">// NEW GAME</p>
+      <h1 class="hero-title">
+        <span class="glitch" data-text="LUAN MAKOTO">LUAN MAKOTO</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span id="typewriter"></span><span class="type-cursor">|</span>
+      </p>
+      <p class="hero-desc" data-i18n="hero.desc">
+        Estudante de Desenvolvimento de Software focado em arquitetura de soluções e automação de processos. Traduzo necessidades operacionais em sistemas eficientes e escaláveis.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="pixel-btn primary" data-i18n="hero.btnProjects">VER PROJETOS</a>
+        <a href="#contact" class="pixel-btn" data-i18n="hero.btnContact">INSERT COIN (CONTATO)</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-chip"><span>LVL</span><strong>MAX</strong></div>
+        <div class="stat-chip"><span data-i18n="hero.class">CLASSE</span><strong data-i18n="hero.classValue">FULL-STACK DEV</strong></div>
+        <div class="stat-chip"><span data-i18n="hero.location">LOCAL</span><strong>Votorantim, SP - BR</strong></div>
+      </div>
+    </div>
+    <div class="pixel-sprite idle-float" aria-hidden="true">
+      <div class="sprite-body"></div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Rolar para baixo">▼</a>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="about" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-book"></span> <span data-i18n="about.title">SOBRE MIM</span></h2>
+
+    <div class="dialogue-box reveal">
+      <div class="dialogue-portrait" aria-hidden="true"><div class="sprite-body small"></div></div>
+      <div class="dialogue-text">
+        <p class="dialogue-name">LUAN_MAKOTO.NPC</p>
+        <p data-i18n="about.text">
+          Estudante de Desenvolvimento de Software e Análise de Sistemas focado em arquitetura de soluções e automação de processos. Combinando bases técnicas com conhecimentos em Administração, trabalho na tradução de necessidades operacionais em sistemas eficientes e escaláveis. Procuro aplicar minha visão sistêmica para construir software que resolva atritos e gere valor real de negócio.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-cart"></span> <span data-i18n="skills.title">INVENTÁRIO / SKILLS</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-frontend" aria-hidden="true"></div>
+        <h3 data-i18n="skills.frontend">FRONT-END</h3>
+        <div class="tag-list">
+          <span class="tag">Angular</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-backend" aria-hidden="true"></div>
+        <h3 data-i18n="skills.backend">BACK-END</h3>
+        <div class="tag-list">
+          <span class="tag">Node.js</span><span class="tag">Java</span><span class="tag">.NET</span><span class="tag">C#</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-cloud" aria-hidden="true"></div>
+        <h3 data-i18n="skills.cloud">CLOUD &amp; INFRA</h3>
+        <div class="tag-list">
+          <span class="tag">AWS</span><span class="tag">Hostinger</span><span class="tag">Git</span><span class="tag">GitHub</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-db" aria-hidden="true"></div>
+        <h3 data-i18n="skills.db">BANCO DE DADOS</h3>
+        <div class="tag-list">
+          <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Oracle</span><span class="tag">MongoDB</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-gear" aria-hidden="true"></div>
+        <h3 data-i18n="skills.methods">METODOLOGIAS</h3>
+        <div class="tag-list">
+          <span class="tag">BPA</span><span class="tag" data-i18n="skills.arch">Arquitetura de Software</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon icon-pixel icon-star" aria-hidden="true"></div>
+        <h3 data-i18n="skills.soft">SOFT SKILLS</h3>
+        <div class="tag-list">
+          <span class="tag" data-i18n="skills.problemSolving">Resolução de Problemas</span><span class="tag" data-i18n="skills.english">Inglês Avançado</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projects" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-controller"></span> <span data-i18n="projects.title">PROJETOS EM DESTAQUE</span></h2>
+
+    <div class="projects-grid">
+
+      <article class="cartridge reveal">
+        <div class="cartridge-top">
+          <div class="cartridge-label">
+            <p class="cartridge-kicker" data-i18n="projects.card1.kicker">CLOUD ERP</p>
+            <h3>Fluxa ERP</h3>
+          </div>
+        </div>
+        <div class="cartridge-body">
+          <p data-i18n="projects.card1.desc">
+            Sistema de gestão empresarial na nuvem com dashboards dinâmicos para controle de inventário e resolução em tempo real de problemas operacionais. Porte mobile com Ionic e Android Studio para experiência multiplataforma.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">AWS</span><span class="tag">TypeORM</span><span class="tag">Tailwind CSS</span><span class="tag">Ionic</span>
+          </div>
+          <a class="pixel-btn small" href="https://github.com/Makotoex000/Fluxa_ERP_System_postegreSQL" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewRepo">VER NO GITHUB ▸</a>
+        </div>
+      </article>
+
+      <article class="cartridge reveal">
+        <div class="cartridge-top">
+          <div class="cartridge-label">
+            <p class="cartridge-kicker" data-i18n="projects.card2.kicker">LeapWise</p>
+            <h3 data-i18n="projects.card2.name">LeapWise</h3>
+          </div>
+        </div>
+        <div class="cartridge-body">
+          <p data-i18n="projects.card2.desc">
+            O LeapWise é uma ferramenta de precificação para clínicas veterinárias. Ela ajuda o dono da clínica ou hospital a descobrir o preço justo para cobrar pelos serviços e produtos, levando em conta todos os custos (insumos, custos fixos, custos variáveis, margem de lucro desejada).
+          </p>
+          <div class="tag-list">
+            <span class="tag">React</span><span class="tag">Vite</span><span class="tag">PostgreSQL</span><span class="tag">Tailwind CSS</span><span class="tag">Node.js</span><span class="tag">Hostinger</span>
+          </div>
+          <a class="pixel-btn small" href="#" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoUnavailable">REPO INDISPONÍVEL</a>
+        </div>
+      </article>
+
+      <article class="cartridge reveal">
+        <div class="cartridge-top">
+          <div class="cartridge-label">
+            <p class="cartridge-kicker" data-i18n="projects.card3.kicker">SISTEMA DE VENDAS</p>
+            <h3 data-i18n="projects.card3.name">Software de Vendas IMMB</h3>
+          </div>
+        </div>
+        <div class="cartridge-body">
+          <p data-i18n="projects.card3.desc">
+            Desenvolvido de ponta a ponta um sistema de vendas local com arquitetura de banco de dados e painéis de controle próprios, aumentando a visibilidade financeira e o controle operacional da instituição.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Node.js</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">Tailwind CSS</span>
+          </div>
+          <a class="pixel-btn small" href="https://github.com/Makotoex000/immb_sales_software"_blank" rel="noopener noreferrer" data-i18n="projects.viewRepo">VER NO GITHUB ▸</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section id="experience" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-scroll"></span> <span data-i18n="experience.title">QUEST LOG / EXPERIÊNCIA</span></h2>
+
+    <div class="quest-log">
+      <div class="quest reveal">
+        <div class="quest-marker active"></div>
+        <div class="quest-content">
+          <p class="quest-date">4/2026 — <span data-i18n="experience.present">PRESENTE</span></p>
+          <h3 data-i18n="experience.job1.title">Engenheiro de Software</h3>
+          <p class="quest-company">LeapWise</p>
+          <p data-i18n="experience.job1.desc">
+            Trabalhei em conjunto com um amigo no desenvolvimento de um sistema de precificação para hospitais e clinicas veterinárias.
+          </p>
+        </div>
+      </div>
+      
+      <div class="quest reveal">
+        <div class="quest-marker done"></div>
+        <div class="quest-content">
+          <p class="quest-date">02/2025 — 03/2026</p>
+          <h3 data-i18n="experience.job2.title">Desenvolvedor Full-Stack</h3>
+          <p class="quest-company">Igreja Messiânica Mundial do Brasil</p>
+          <p data-i18n="experience.job2.desc">
+          Projetei e desenvolvi o Software de Vendas IMMB de ponta a ponta utilizando Node.js, Angular, PostgreSQL e Tailwind CSS. Implementei a arquitetura da base de dados e dashboards, aumentando a visibilidade financeira e o controle operacional da instituição.
+          </p>
+        </div>
+        
+        <br>
+        <div class="quest reveal">
+        <div class="quest-marker done"></div>
+        <div class="quest-content">
+          <p class="quest-date">04/2024 — 09/2025</p>
+          <h3 data-i18n="experience.job3.title">Auxiliar de Produção</h3>
+          <p class="quest-company">Nipro Medical Corporation</p>
+          <p data-i18n="experience.job3.desc">
+          Trabalhei em ambiente corporativo de alta precisão. Desenvolvi forte disciplina operacional, cumprimento rigoroso de metas e foco na qualidade e conformidade dos processos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+              <!--EDUCACAO-->
+  <section id="education" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-hat"></span> <span data-i18n="education.title">EDUCAÇÃO</span></h2>
+
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <span class="edu-badge in-progress" data-i18n="education.inProgress">EM CURSO</span>
+        <h3>Análise e Desenvolvimento de Sistemas</h3>
+        <p class="edu-school">Centro Universitário Facens</p>
+        <p data-i18n="education.facens">Foco em fundamentos de engenharia de software, arquitetura e desenvolvimento estruturado.</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <span class="edu-badge in-progress" data-i18n="education.inProgress">EM CURSO</span>
+        <h3 data-i18n="education.rocketseatTitle">Bootcamp Full-Stack</h3>
+        <p class="edu-school">Rocketseat</p>
+        <p data-i18n="education.rocketseat">Especialização prática na construção de aplicações do zero à implementação no ecossistema web moderno.</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <span class="edu-badge done" data-i18n="education.completed">CONCLUÍDO</span>
+        <h3 data-i18n="education.przTitle">Técnico em Administração</h3>
+        <p class="edu-school">Proz Educação <span class="edu-dates">· 01/2022 – 12/2023</span></p>
+        <p data-i18n="education.prz">Base sólida em processos de negócio, fluxos operacionais e gestão corporativa.</p>
+      </div>
+
+      <div class="edu-card reveal">
+        <span class="edu-badge done" data-i18n="education.completed">CONCLUÍDO</span>
+        <h3 data-i18n="education.ccbeuTitle">Curso de Inglês</h3>
+        <p class="edu-school">Centro Cultural Sorocaba CCBEU <span class="edu-dates">· 2016 – 2018</span></p>
+        <p data-i18n="education.ccbeu">Foco em conversação e compreensão de texto, estabelecendo a base para o domínio técnico avançado do idioma.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <h2 class="section-title reveal"><span class="icon-pixel icon-mail"></span> <span data-i18n="contact.title">CONTINUE? / CONTATO</span></h2>
+
+    <div class="contact-panel reveal">
+      <p class="contact-lead" data-i18n="contact.lead">Vamos conversar sobre o próximo projeto. Escolha uma opção abaixo:</p>
+      <div class="contact-grid">
+        <a class="contact-btn pixel-btn" href="mailto:luanmakoto7@gmail.com">
+          <span class="icon-pixel icon-mail small"></span> luanmakoto7@gmail.com
+        </a>
+        <a class="contact-btn pixel-btn" href="tel:+5515988221979">
+          <span class="icon-pixel icon-phone small"></span> (15) 98822-1979
+        </a>
+        <a class="contact-btn pixel-btn" href="https://www.linkedin.com/in/luanmakoto/" target="_blank" rel="noopener noreferrer">
+          <span class="icon-pixel icon-linkedin small"></span> LinkedIn
+        </a>
+        <a class="contact-btn pixel-btn" href="https://github.com/Makotoex000" target="_blank" rel="noopener noreferrer">
+          <span class="icon-pixel icon-github small"></span> GitHub
+        </a>
+      </div>
+      <p class="contact-location"><span class="icon-pixel icon-pin small"></span> Votorantim, São Paulo, Brasil</p>
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer">
+  <p><span class="pixel-heart small" aria-hidden="true"></span> <span data-i18n="footer.text">Feito com café e muitos pixels por Luan Makoto</span> — © <span id="year"></span></p>
+  <p class="footer-small" data-i18n="footer.hint">Pressione ESC a qualquer momento para nada acontecer. 8-bit forever.</p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
